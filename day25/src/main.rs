@@ -241,5 +241,7 @@ fn main() -> anyhow::Result<()> {
     dbg!(&part2);
 
 
+    // Looking at the graphviz output: graphviz would have also been able to solve this easily (two
+    // big node clusters connected with three edges
     Ok(())
 }
